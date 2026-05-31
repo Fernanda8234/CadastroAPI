@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/resete.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/app.js" defer type="module"></script> 
+    <title>Cadastrar contatos</title>
+</head>
+<body>
+    <header>
+        <label for="foto" class="avatar">
+            <img id="preview" src="./img/avatar.png">
+            <input id="foto" type="file" accept="image/*">
+        </label>
+    </header>
+    <main>
+        <div class="dadosFormulario">
+            <form class=" formulario">
+                <div class="caixa">
+                    <label for="nome">Nome</label>
+                    <input id="nome" type="text">
+
+                    <label for="email">Email</label>
+                    <input id="email" type="email">
+
+                    <label for="telefone">Telefone</label>
+                    <input id="telefone" type="tel">
+                </div>
+                <div class="caixa">
+                    <label for="endereco">Endereço</label>
+                    <input id="endereco" type="text">
+
+                    <label for="cidade">Cidade</label>
+                    <input id="cidade" type="text">
+                </div>
+            </form>
+                <button id="salvar" type="button">Salvar</button>
+        </div>
+            <details>
+                <summary>Ver contatos</summary>
+                    <div class="tabela">
+                        <table>
+                            
+                            <thead>
+                                <tr>
+                                    <th>id</th>
+                                    <th>foto</th>
+                                    <th>nome</th>
+                                    <th>email</th>
+                                    <th>telefone</th>
+                                    <th>endereço</th>
+                                    <th>cidade</th>
+                                    <th>Ação</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="conteudo"></tbody>
+
+                        </table>
+                </div>
+            </details>
+    </main>
+</body>
+</html>
